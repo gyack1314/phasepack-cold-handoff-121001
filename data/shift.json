@@ -2115,15 +2115,15 @@
       "boxes": 2,
       "plate_positions": 3,
       "max_c": 6.0,
-      "start_s": 480,
-      "arrive_s": 2380,
-      "last_pick_s": 465,
+      "start_s": 490,
+      "arrive_s": 2480,
+      "last_pick_s": 482,
       "allowed_pack_h": [
         8,
         14
       ],
       "priority": 2,
-      "initial_box_temperature_c": 4.42,
+      "initial_box_temperature_c": 5.48,
       "roadside_replacement_conflict": [
         "K16",
         "K24"
@@ -2131,6 +2131,16 @@
       "latest_alternate_pick_s": 478,
       "known_requires_only_coldest_state_may_substitute": true,
       "repair_only_candidates": [
+        "K16",
+        "K25"
+      ],
+      "old_scanned_pre_pick_s": 465,
+      "initial_frozen_kit_required": 2,
+      "preassigned_good_plates": [
+        "K17",
+        "K18"
+      ],
+      "one_of_remaining_after_preassigned": [
         "K16",
         "K25"
       ]
@@ -2534,5 +2544,15 @@
       "original_asset": "K00",
       "may-be-sent-back-to-quarantine-first": true
     }
-  ]
+  ],
+  "qualification_after_labelling_failure": {
+    "model_candidates": "distinct live heat content profiles qualified by source marker, measurement uncertainties in official intake notice",
+    "missing_prior_curve_if_cold_station": true,
+    "active_control_period_s": [
+      435,
+      505
+    ],
+    "measurement_profiles": "two_faced_phase_protocol.json",
+    "plate_replacement_claims_require_active_lot_and_handoff_receipt": true
+  }
 }

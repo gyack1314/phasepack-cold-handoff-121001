@@ -1,0 +1,54 @@
+{
+  "intake_window_s": [
+    435,
+    490
+  ],
+  "sensor_tick": "clock-A unchanged by delayed arrival",
+  "dimensions": {
+    "reading_coordinates_mm": [
+      0,
+      8,
+      21,
+      40,
+      55,
+      60
+    ],
+    "span_mm": 60,
+    "frame_tag": "roadside-precheck",
+    "material_grade": "station material family"
+  },
+  "conformance": "The approved trial drops compatible temperature histories only with appropriately measured data and same-plate identity.",
+  "temperature_observation_band_c": 0.065,
+  "core_is_not_measured_on_either_one_sided_surface": true,
+  "qualification_event_s": 469,
+  "measurement_positions_mm": [
+    0,
+    60
+  ],
+  "camerabay_sensor_arrives_s": 475,
+  "joint_observables": [
+    "temperature both faces",
+    "two cold-room exposures",
+    "quoted finite family"
+  ],
+  "hypotheses": [
+    {
+      "id": "room-return-full",
+      "measured_surfaces_c": [
+        -0.1,
+        -0.1
+      ],
+      "expected_solid_profile_asset": "plate-history-first.csv"
+    },
+    {
+      "id": "room-return-half",
+      "measured_surfaces_c": [
+        -0.1,
+        -0.1
+      ],
+      "expected_solid_profile_asset": "plate-history-second.csv"
+    }
+  ],
+  "history_assets_use_isolated_device_time_to_key": true,
+  "conditional_lane_occupancy": "new choice uses actual signed operator acceptance at road stop before transport manifest"
+}
