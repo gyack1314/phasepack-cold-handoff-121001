@@ -2143,7 +2143,20 @@
       "one_of_remaining_after_preassigned": [
         "K16",
         "K25"
-      ]
+      ],
+      "alternative_equipment_release_contract": {
+        "second_box_actual_count_remains": 2,
+        "fixed_indices_accounted_for_by_existing_ice_kits": [
+          0,
+          1
+        ],
+        "one_disputed_plate_position": {
+          "box": 0,
+          "slot": "farthest-from-door"
+        },
+        "other_slots": "all other slots in both boxes secured via existing kit, no farther heat requalification",
+        "cannot_move_the_single_active_plate_without_signed_road_stop": true
+      }
     },
     {
       "job": "L03",
@@ -2454,7 +2467,12 @@
     "roadside_at_s": 505,
     "operator_published_s": 422,
     "old_K00_custody": "sealed-on-L01-until-actual-roadside-swap",
-    "frozen_temperature_threshold_in_c": 6
+    "frozen_temperature_threshold_in_c": 6,
+    "ground_manifest_interval_s": [
+      480,
+      520
+    ],
+    "original_fitting_must_stay_valid_until_physical_removal": true
   },
   "cooling_box_intervals": [
     {
@@ -2554,5 +2572,16 @@
     ],
     "measurement_profiles": "two_faced_phase_protocol.json",
     "plate_replacement_claims_require_active_lot_and_handoff_receipt": true
+  },
+  "roadside_readback": {
+    "ambiguous_pickup_cameras_are_independent": true,
+    "mixed_serial_must_not_be_counted_as_good_spare": true,
+    "available_at_s": [
+      469,
+      476,
+      505
+    ],
+    "new_physical_handoff_should_affect_L02_latest_pick_s": 482,
+    "advance_reservation_if_uncertain_keeps_L02_can_use_noncontested_kit_if_genuinely_independent": true
   }
 }

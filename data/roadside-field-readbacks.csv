@@ -1,0 +1,8 @@
+case,op_source,event_id,physical_s,received_s,plate,container,station_stage,record
+K16-matches,cabinet,pick-16-476,476,477,K16,cold-carrier-2,station-clock-v8,leaves
+K16-matches,roadside,pick-16-476,505,506,K16,L01-box-1,station-clock-v8,loaded-after-removing-K00
+K24-reported-instead,cabinet,pick-16-476,476,477,K16,cold-carrier-2,station-clock-v8,leaves
+K24-reported-instead,roadside,pick-24-475,505,506,K24,L01-box-1,station-clock-v8,different-serial-loaded
+K16-still-available,cabinet,pick-delayed,476,477,K16,S0,station-clock-v8,not-released
+K16-still-available,roadside,pick-delayed,505,505.6,K00,L01-box-1,station-clock-v8,original-accessory-stays
+K25-foreign-label,cabinet,pick-25-relabel,470,477,K25,S1,station-clock-v7,prior-label-not-yet-verified

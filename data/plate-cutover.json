@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "name": "plate-history-first.csv",
+      "sha256": "571d4136d386bc23b17bd3a42cf4b0ff1e74e5be22c008e35e286de9a3a4cfad",
+      "valid_family": "cold-depot independent recorder",
+      "observed_at_s": 469,
+      "received_at_s": 475,
+      "not_full_old_archive": true,
+      "concentration_number": "plate-history-first"
+    },
+    {
+      "name": "plate-history-second.csv",
+      "sha256": "58b1ea96ac4463b5d57bbcbca8236b66b7a54445e440ef8390358319a69019c2",
+      "valid_family": "cold-depot independent recorder",
+      "observed_at_s": 469,
+      "received_at_s": 475,
+      "not_full_old_archive": true,
+      "concentration_number": "plate-history-second"
+    }
+  ],
+  "metrology": "two signed finite class candidates, equal reported boundary temperatures at 469",
+  "magazine": "missing original prior construction at remote vehicle handoff",
+  "station_handoff_s": 475,
+  "observer_requires_both_face_states_and_same_plate_custody": true,
+  "data_candidate_link": "satisfy thermal acceptance and exact moved plate",
+  "second_side_samples": "phase-face-readings.csv"
+}
