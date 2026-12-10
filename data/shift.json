@@ -2128,7 +2128,7 @@
         "K16",
         "K24"
       ],
-      "latest_alternate_pick_s": 478,
+      "latest_alternate_pick_s": 482,
       "known_requires_only_coldest_state_may_substitute": true,
       "repair_only_candidates": [
         "K16",
@@ -2155,7 +2155,8 @@
           "slot": "farthest-from-door"
         },
         "other_slots": "all other slots in both boxes secured via existing kit, no farther heat requalification",
-        "cannot_move_the_single_active_plate_without_signed_road_stop": true
+        "reserved_candidate_is_not_moved_until_actual_scanner_ack": true,
+        "urgent_reassignment_permission_valid_at_s": 475.5
       },
       "disputed_position_contract": {
         "box0_actual_fixed_kit": [
@@ -2376,16 +2377,24 @@
       "job": "L16",
       "boxes": 4,
       "plate_positions": 2,
-      "max_c": 6.0,
+      "max_c": 6.69,
       "start_s": 3000,
       "arrive_s": 5460,
       "last_pick_s": 2985,
       "allowed_pack_h": [
-        8,
         14
       ],
       "priority": 4,
-      "initial_box_temperature_c": 4.16
+      "initial_box_temperature_c": 5.2,
+      "effective_wall_w_k": 1.9,
+      "effective_external_thermal_mass_j_k": 38500,
+      "actual_box0_disputed_plate": "K00",
+      "fixed_previous_equipment_is_accounted_for_in_effective_box_load": true,
+      "prepared_in_air_c": [
+        16,
+        16
+      ],
+      "prepared_from_s": 2985
     },
     {
       "job": "L17",
@@ -2439,12 +2448,10 @@
   "returned": {
     "at_s": 2980,
     "plate": "K00",
-    "surface_c": 2.1,
-    "front_strip_mm": [
-      12,
-      17
-    ],
-    "custody": "recheck"
+    "required_prior_event": "physically removed from L01 at 505",
+    "return_methods": "return-thermometer.csv",
+    "next_release_at_s": 2985,
+    "mismatch_is_quarantined": true
   },
   "physical_events": [
     {
@@ -2502,7 +2509,19 @@
       "original_recipient_delivery": "next scheduled shipment, no direct delivery receipt at 2780",
       "relay_max_c": 6,
       "separate_confirmation_required": true
-    }
+    },
+    "wrong_spare_transfer": {
+      "plate": "K24",
+      "source": "separately numbered depot carrier",
+      "cut_from_own_cabinet_s": 490,
+      "locker_air_c": 31,
+      "films_w_m2_k": [
+        14,
+        14
+      ],
+      "actual_fitted_at_s": 505
+    },
+    "location_if_wrong_spare_fitted": "K16 remains in its carrier, so the completed wrong fit does not release K16 for L02 at the earlier 482 cutoff."
   },
   "cooling_box_intervals": [
     {
@@ -2534,7 +2553,8 @@
       "at_s": 438,
       "state": "staged-spare-ready-too-late-for-L02",
       "chiller_zone": "S0",
-      "min_bay_ready_s": 490
+      "min_bay_ready_s": 490,
+      "actual_road_transfer_s_if_driver_misloads": 490
     },
     {
       "id": "K25",
@@ -2561,7 +2581,7 @@
       "basis": "reported arrival 2780"
     },
     {
-      "name": "L02-reserves-frozen-spare",
+      "name": "L02 requests one qualified spare from reserved pool; no specific plate leaves",
       "physical_s": 465,
       "requires_candidate_pool": [
         "K16",
@@ -2577,7 +2597,9 @@
     {
       "name": "propose-shift-sole-qualified-replacement",
       "physical_s": 474,
-      "crew_ack_before_s": 482
+      "crew_ack_before_s": 476,
+      "actual_preauthorization_s": 475.5,
+      "allows_either": "Give actual K16 to L01 requiring direct delivery, or retain K16 for L02 and allow unexchanged L01 to transfer to chilled relay"
     },
     {
       "name": "observed-actual-roadside-transfer",
@@ -2622,17 +2644,33 @@
     "commands": [
       "remove-from-rack",
       "fit-road-box",
-      "issue-next-box"
+      "issue-next-box",
+      "relay-box",
+      "return-from-road",
+      "issue-late-box"
     ],
     "actual_times_s": {
       "remove-from-rack": 476,
       "fit-road-box": 505,
-      "issue-next-box": 482
+      "issue-next-box": 482,
+      "relay-box": 1570,
+      "return-from-road": 2980,
+      "issue-late-box": 2985
     },
     "answers": [
       "moved",
       "moved-no-reply",
       "stayed"
     ]
-  }
+  },
+  "return_condition": {
+    "recovered_case": "road removal verified; ambient 24 C from 505 to 520 with films [25,22]",
+    "lockers": "at 520 begin independently measured return-locker record; films [25,22] through 2985, including while moved from common intake at 2980; condition inside carrier stays fixed through 2985",
+    "L16": "only one box slot awaits K00, independent ice kit takes other slot and is accounted for in stated effective load; return custody alone grants no thermal proof",
+    "no-road-swap": {
+      "K00_stays_in_relay_continuing_custody": true,
+      "earliest_return_s": 3070
+    }
+  },
+  "workload": "18 load requests including one already dispatched at t=422 and 17 outstanding at that event."
 }

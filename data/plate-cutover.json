@@ -2,33 +2,35 @@
   "records": [
     {
       "name": "plate-history-first.csv",
-      "sha256": "cc4ab729b905873dd673c61f5a27cead7829c0508c79c9c81301b7382ed6023b",
+      "sha256": "17d0011b6600c31b723a109eaefa0af4dc7e971341924df68d7b84a86f067881",
       "valid_family": "cold-depot independent recorder",
       "observed_at_s": 469,
       "received_at_s": 475,
       "not_full_old_archive": true,
       "delivered_cards_are_alternatives": true,
-      "physical_serial_subject_to_signed_confirmation": "K25"
+      "physical_serial_subject_to_signed_confirmation": "K25",
+      "sample_interpretation": "Positions in mm along thickness, from the first material face; profile samples have 0.125 mm spacing."
     },
     {
       "name": "plate-history-second.csv",
-      "sha256": "d17b620429a3566cdbbe438bd3f712427bb558bc0d2cd0ba3c4d757c1a580246",
+      "sha256": "d767f6475fe7dc6012dafb8883c072fcf4ec57ee56a7ea49cbe648543c401509",
       "valid_family": "cold-depot independent recorder",
       "observed_at_s": 469,
       "received_at_s": 475,
       "not_full_old_archive": true,
       "delivered_cards_are_alternatives": true,
-      "physical_serial_subject_to_signed_confirmation": "K25"
+      "physical_serial_subject_to_signed_confirmation": "K25",
+      "sample_interpretation": "Positions in mm along thickness, from the first material face; profile samples have 0.125 mm spacing."
     }
   ],
-  "metrology": "Two admissible recorder hypotheses with both surfaces at -0.10 C at t=469. Surface readings may stay indistinguishable for the duration of the short test.",
+  "metrology": "Two admissible recorder hypotheses have the same two near-surface probes at t=469. These probes do not resolve the candidate profiles over the short intake visit.",
   "magazine": "missing original prior construction at remote vehicle handoff",
   "station_handoff_s": 475,
   "observer_requires_both_face_states_and_same_plate_custody": true,
   "data_candidate_link": "satisfy thermal acceptance and exact moved plate",
   "second_side_samples": "phase-face-readings.csv",
   "identification_evidence": "K25-label-qualification.csv",
-  "expected_accepted_label": "bay-clock-v8",
+  "expected_accepted_label": "station-clock-v8",
   "branch_delivery_s": 481,
   "rejection_only_affects_k25": true
 }

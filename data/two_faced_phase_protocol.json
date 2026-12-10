@@ -6,26 +6,23 @@
   "sensor_tick": "station-clock-v8",
   "dimensions": {
     "reading_coordinates_mm": [
-      0,
-      8,
-      21,
-      40,
-      55,
-      60
+      0.078125,
+      59.921875
     ],
     "span_mm": 60,
     "frame_tag": "roadside-precheck",
-    "material_grade": "station material family"
+    "material_grade": "station material family",
+    "plate_field_grid_mm": "0 to 60 inclusive at 0.125 mm intervals from the first physical face"
   },
   "conformance": "The approved trial drops compatible temperature histories only with appropriately measured data and same-plate identity.",
   "temperature_observation_band_c": 0.065,
   "core_is_not_measured_on_either_one_sided_surface": true,
   "qualification_event_s": 469,
   "measurement_positions_mm": [
-    0,
-    60
+    0.078125,
+    59.921875
   ],
-  "camerabay_sensor_arrives_s": 475,
+  "camerabay_sensor_arrives_s": 475.15,
   "joint_observables": [
     "temperature both faces",
     "matched independent recorder record",
@@ -79,5 +76,6 @@
       14
     ]
   },
-  "identity_and_active_profile_confirmation": "K25-label-qualification.csv"
+  "identity_and_active_profile_confirmation": "K25-label-qualification.csv",
+  "clock_for_signed_receipts": "station-clock-v8"
 }

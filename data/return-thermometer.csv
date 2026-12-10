@@ -1,0 +1,4 @@
+case,serial,clock,received_s,start_s,end_s,locker_air_c,sample_s,near_surface_front_c,near_surface_back_c,abs_sensor_c
+handled-chilled,K00,station-clock-v8,2980,520,2985,-18,2980.05,-13.15,-10.63,0.065
+handled-temperate,K00,station-clock-v8,2980,520,2985,-4,2980.05,-3.08,-2.31,0.065
+foreign-thermometer,K00,station-clock-v7,2980,520,2985,-18,2980.05,-13.15,-10.63,0.065
