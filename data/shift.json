@@ -2124,7 +2124,12 @@
         14
       ],
       "priority": 2,
-      "initial_box_temperature_c": 4.42
+      "initial_box_temperature_c": 4.42,
+      "roadside_replacement_conflict": [
+        "K16",
+        "K24"
+      ],
+      "latest_alternate_pick_s": 478
     },
     {
       "job": "L03",
@@ -2431,6 +2436,56 @@
     "configured_panel_count": 2,
     "transport_sensor_grade_c": 0.15,
     "bay_window_ends_s": 535,
-    "loaded_plate_lot": "pool-K"
+    "loaded_plate_lot": "pool-K",
+    "roadside_at_s": 505
+  },
+  "cooling_box_intervals": [
+    {
+      "id": "L01-hatch-check",
+      "starts_s": 479,
+      "ends_s": 486,
+      "ambient_c": 36,
+      "ramp_outside_heat_w_k": 11.2
+    },
+    {
+      "id": "L01-traffic-wait",
+      "starts_s": 492,
+      "ends_s": 505,
+      "ambient_c": 35,
+      "ramp_outside_heat_w_k": 2.4
+    }
+  ],
+  "custody_readbacks": [
+    {
+      "id": "K16",
+      "at_s": 435,
+      "state": "available-charger-handoff",
+      "chiller_zone": "S0",
+      "min_bay_ready_s": 487
+    },
+    {
+      "id": "K24",
+      "at_s": 438,
+      "state": "qualified-for-L02-if-retained",
+      "chiller_zone": "S0",
+      "min_bay_ready_s": 501
+    },
+    {
+      "id": "K25",
+      "at_s": 438,
+      "state": "temperature-label-lost",
+      "chiller_zone": "S1",
+      "measurable_again_s": 546
+    }
+  ],
+  "handoff_transport": {
+    "ambient_c": 31,
+    "depart_from_station_s": 476,
+    "arrive_roadside_s": 503,
+    "insulating_cover_film_w_m2_k": [
+      14,
+      14
+    ],
+    "independent_operator_ack_required": true
   }
 }
