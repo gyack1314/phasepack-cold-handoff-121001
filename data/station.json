@@ -1,0 +1,66 @@
+{
+  "plate_d_m": 0.06,
+  "width_m": 0.38,
+  "height_m": 0.26,
+  "density_kg_m3": 879,
+  "solid_k_w_m_k": 0.245,
+  "liquid_k_w_m_k": 0.166,
+  "initial_air_c": -13,
+  "density_j_cross_check_per_kg": 187000,
+  "enthalpy_j_kg_at_c": [
+    [
+      -20,
+      -40000
+    ],
+    [
+      -10,
+      -20000
+    ],
+    [
+      -1,
+      -2000
+    ],
+    [
+      -0.3,
+      0
+    ],
+    [
+      0.3,
+      187000
+    ],
+    [
+      1,
+      189000
+    ],
+    [
+      10,
+      209000
+    ]
+  ],
+  "pack_h_w_m2_k": [
+    8,
+    14,
+    22
+  ],
+  "package_air_heat_capacity_j_k": 38500,
+  "external_temp_c": [
+    [
+      0,
+      32
+    ],
+    [
+      1080,
+      34
+    ],
+    [
+      2500,
+      31
+    ],
+    [
+      5120,
+      26
+    ]
+  ],
+  "count": 96,
+  "cells_per_plate": 384
+}

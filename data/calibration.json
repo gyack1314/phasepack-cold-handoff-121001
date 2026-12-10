@@ -1,0 +1,26 @@
+[
+  {
+    "id": "chill-hard",
+    "initial_c": 0,
+    "initial_liquid": 1,
+    "left_face_c": -14,
+    "right_end_mm": 60,
+    "right_face_c": 0,
+    "cp_j_kg_k": 2000,
+    "k_w_m_k": 0.245,
+    "latent_j_kg": 187000,
+    "rho_kg_m3": 879
+  },
+  {
+    "id": "chill-soft",
+    "initial_c": 0,
+    "initial_liquid": 1,
+    "left_face_c": -6,
+    "right_end_mm": 60,
+    "right_face_c": 0,
+    "cp_j_kg_k": 2000,
+    "k_w_m_k": 0.245,
+    "latent_j_kg": 187000,
+    "rho_kg_m3": 879
+  }
+]

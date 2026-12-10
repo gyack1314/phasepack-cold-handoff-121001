@@ -1,0 +1,2403 @@
+{
+  "plates": [
+    {
+      "id": "K00",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "sealed"
+    },
+    {
+      "id": "K01",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "sealed"
+    },
+    {
+      "id": "K02",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "sealed"
+    },
+    {
+      "id": "K03",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "sealed"
+    },
+    {
+      "id": "K04",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "sealed"
+    },
+    {
+      "id": "K05",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "sealed"
+    },
+    {
+      "id": "K06",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "sealed"
+    },
+    {
+      "id": "K07",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "sealed"
+    },
+    {
+      "id": "K08",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "sealed"
+    },
+    {
+      "id": "K09",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "sealed"
+    },
+    {
+      "id": "K10",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "sealed"
+    },
+    {
+      "id": "K11",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "sealed"
+    },
+    {
+      "id": "K12",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "sealed"
+    },
+    {
+      "id": "K13",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "sealed"
+    },
+    {
+      "id": "K14",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "sealed"
+    },
+    {
+      "id": "K15",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K16",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K17",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K18",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K19",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K20",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K21",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K22",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K23",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K24",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K25",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K26",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K27",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K28",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K29",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K30",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K31",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K32",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K33",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K34",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K35",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K36",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K37",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K38",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K39",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K40",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K41",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K42",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K43",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K44",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K45",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K46",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K47",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K48",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K49",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K50",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K51",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K52",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K53",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K54",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K55",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K56",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K57",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K58",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K59",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K60",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K61",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K62",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K63",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K64",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K65",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K66",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K67",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K68",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K69",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K70",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K71",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K72",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K73",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K74",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K75",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K76",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K77",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K78",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K79",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K80",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K81",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K82",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K83",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K84",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K85",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K86",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K87",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K88",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K89",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        2.9,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K90",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        3.2800000000000002,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K91",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        1.0,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    },
+    {
+      "id": "K92",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -1.0,
+        1.38,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S0",
+      "custody": "charger"
+    },
+    {
+      "id": "K93",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        -0.5,
+        1.76,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S1",
+      "custody": "charger"
+    },
+    {
+      "id": "K94",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.0,
+        2.14,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S2",
+      "custody": "charger"
+    },
+    {
+      "id": "K95",
+      "x_mm": [
+        0,
+        8,
+        21,
+        40,
+        55,
+        60
+      ],
+      "initial_t_c": [
+        -7,
+        -4,
+        0.5,
+        2.52,
+        -2,
+        -5
+      ],
+      "cabinet_zone": "S3",
+      "custody": "charger"
+    }
+  ],
+  "cabinet": [
+    {
+      "zone": "S0",
+      "open_windows_s": [
+        [
+          45,
+          135
+        ],
+        [
+          510,
+          575
+        ]
+      ],
+      "closed_air_c": -16,
+      "open_air_c": 11,
+      "films_w_m2_k": [
+        19,
+        13
+      ]
+    },
+    {
+      "zone": "S1",
+      "open_windows_s": [
+        [
+          130,
+          220
+        ],
+        [
+          540,
+          605
+        ]
+      ],
+      "closed_air_c": -15,
+      "open_air_c": 11,
+      "films_w_m2_k": [
+        19,
+        14
+      ]
+    },
+    {
+      "zone": "S2",
+      "open_windows_s": [
+        [
+          215,
+          305
+        ],
+        [
+          570,
+          635
+        ]
+      ],
+      "closed_air_c": -14,
+      "open_air_c": 11,
+      "films_w_m2_k": [
+        19,
+        15
+      ]
+    },
+    {
+      "zone": "S3",
+      "open_windows_s": [
+        [
+          300,
+          390
+        ],
+        [
+          600,
+          665
+        ]
+      ],
+      "closed_air_c": -13,
+      "open_air_c": 11,
+      "films_w_m2_k": [
+        19,
+        16
+      ]
+    }
+  ],
+  "loads": [
+    {
+      "job": "L01",
+      "boxes": 1,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 300,
+      "arrive_s": 2160,
+      "last_pick_s": 285,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 1
+    },
+    {
+      "job": "L02",
+      "boxes": 2,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 480,
+      "arrive_s": 2380,
+      "last_pick_s": 465,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 2
+    },
+    {
+      "job": "L03",
+      "boxes": 3,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 660,
+      "arrive_s": 2600,
+      "last_pick_s": 645,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 3
+    },
+    {
+      "job": "L04",
+      "boxes": 4,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 840,
+      "arrive_s": 2820,
+      "last_pick_s": 825,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 4
+    },
+    {
+      "job": "L05",
+      "boxes": 1,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 1020,
+      "arrive_s": 3040,
+      "last_pick_s": 1005,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 1
+    },
+    {
+      "job": "L06",
+      "boxes": 2,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 1200,
+      "arrive_s": 3260,
+      "last_pick_s": 1185,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 2
+    },
+    {
+      "job": "L07",
+      "boxes": 3,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 1380,
+      "arrive_s": 3480,
+      "last_pick_s": 1365,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 3
+    },
+    {
+      "job": "L08",
+      "boxes": 4,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 1560,
+      "arrive_s": 3700,
+      "last_pick_s": 1545,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 4
+    },
+    {
+      "job": "L09",
+      "boxes": 1,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 1740,
+      "arrive_s": 3920,
+      "last_pick_s": 1725,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 1
+    },
+    {
+      "job": "L10",
+      "boxes": 2,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 1920,
+      "arrive_s": 4140,
+      "last_pick_s": 1905,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 2
+    },
+    {
+      "job": "L11",
+      "boxes": 3,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 2100,
+      "arrive_s": 4360,
+      "last_pick_s": 2085,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 3
+    },
+    {
+      "job": "L12",
+      "boxes": 4,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 2280,
+      "arrive_s": 4580,
+      "last_pick_s": 2265,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 4
+    },
+    {
+      "job": "L13",
+      "boxes": 1,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 2460,
+      "arrive_s": 4800,
+      "last_pick_s": 2445,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 1
+    },
+    {
+      "job": "L14",
+      "boxes": 2,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 2640,
+      "arrive_s": 5020,
+      "last_pick_s": 2625,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 2
+    },
+    {
+      "job": "L15",
+      "boxes": 3,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 2820,
+      "arrive_s": 5240,
+      "last_pick_s": 2805,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 3
+    },
+    {
+      "job": "L16",
+      "boxes": 4,
+      "plate_positions": 2,
+      "max_c": 6.0,
+      "start_s": 3000,
+      "arrive_s": 5460,
+      "last_pick_s": 2985,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 4
+    },
+    {
+      "job": "L17",
+      "boxes": 1,
+      "plate_positions": 3,
+      "max_c": 6.0,
+      "start_s": 3180,
+      "arrive_s": 5680,
+      "last_pick_s": 3165,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 1
+    },
+    {
+      "job": "L18",
+      "boxes": 2,
+      "plate_positions": 4,
+      "max_c": 6.0,
+      "start_s": 3360,
+      "arrive_s": 5900,
+      "last_pick_s": 3345,
+      "allowed_pack_h": [
+        8,
+        14
+      ],
+      "priority": 2
+    }
+  ],
+  "handed_over": {
+    "job": "L01",
+    "at_s": 303,
+    "plates": [
+      "K00",
+      "K01"
+    ]
+  },
+  "delay": {
+    "job": "L01",
+    "at_s": 422,
+    "arrival_moved_to_s": 2780,
+    "available_roadside_handling_s": [
+      490,
+      535
+    ],
+    "swaps_only_if_crew_brings_replacement": true
+  },
+  "returned": {
+    "at_s": 2980,
+    "plate": "K00",
+    "surface_c": 2.1,
+    "front_strip_mm": [
+      12,
+      17
+    ],
+    "custody": "recheck"
+  },
+  "physical_events": [
+    {
+      "t_s": 490,
+      "type": "arrive_handoff",
+      "job": "L01"
+    },
+    {
+      "t_s": 505,
+      "type": "exchange_support_window",
+      "job": "L01",
+      "possible_plate_pool": [
+        "K16",
+        "K24",
+        "K25"
+      ]
+    },
+    {
+      "t_s": 2980,
+      "type": "receive_return",
+      "job": "L01",
+      "plate": "K00"
+    }
+  ]
+}

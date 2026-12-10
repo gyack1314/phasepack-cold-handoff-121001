@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(phasepack_cold_handoff LANGUAGES CXX)
+add_executable(inspect_curve tools/inspect_curve.cpp)
+target_compile_features(inspect_curve PRIVATE cxx_std_20)
+target_compile_options(inspect_curve PRIVATE -Wall -Wextra -Wpedantic)
