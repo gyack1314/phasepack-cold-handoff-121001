@@ -1,9 +1,9 @@
 {
   "intake_window_s": [
-    435,
-    490
+    469,
+    476
   ],
-  "sensor_tick": "clock-A unchanged by delayed arrival",
+  "sensor_tick": "station-clock-v8",
   "dimensions": {
     "reading_coordinates_mm": [
       0,
@@ -28,8 +28,8 @@
   "camerabay_sensor_arrives_s": 475,
   "joint_observables": [
     "temperature both faces",
-    "two cold-room exposures",
-    "quoted finite family"
+    "matched independent recorder record",
+    "receipt of signed actual serial"
   ],
   "hypotheses": [
     {
@@ -50,5 +50,34 @@
     }
   ],
   "history_assets_use_isolated_device_time_to_key": true,
-  "conditional_lane_occupancy": "new choice uses actual signed operator acceptance at road stop before transport manifest"
+  "conditional_lane_occupancy": "new choice uses actual signed operator acceptance at road stop before transport manifest",
+  "outside_air_c_faces": {
+    "469-476": [
+      -10,
+      10
+    ],
+    "476-482": [
+      -15,
+      -15
+    ],
+    "482-490": [
+      24,
+      24
+    ]
+  },
+  "films_w_m2_k_faces": {
+    "469-476": [
+      19,
+      31
+    ],
+    "476-482": [
+      19,
+      14
+    ],
+    "482-490": [
+      14,
+      14
+    ]
+  },
+  "identity_and_active_profile_confirmation": "K25-label-qualification.csv"
 }

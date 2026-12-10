@@ -2156,6 +2156,25 @@
         },
         "other_slots": "all other slots in both boxes secured via existing kit, no farther heat requalification",
         "cannot_move_the_single_active_plate_without_signed_road_stop": true
+      },
+      "disputed_position_contract": {
+        "box0_actual_fixed_kit": [
+          "K17",
+          "K18"
+        ],
+        "box0_candidate_spares": [
+          "K16",
+          "K25"
+        ],
+        "prepare_from_s": 482,
+        "ready_by_s": 482,
+        "pack_air_c_until_490": 24,
+        "pack_before_delivery_film_w_m2_k": [
+          14,
+          14
+        ],
+        "box1": "independently committed equipment; protected, no other reassignment under this incident",
+        "initial_box_air_at_departure_c": 5.48
       }
     },
     {
@@ -2472,7 +2491,18 @@
       480,
       520
     ],
-    "original_fitting_must_stay_valid_until_physical_removal": true
+    "original_fitting_must_stay_valid_until_physical_removal": true,
+    "maximum_release_temperature_c": 6,
+    "additional_destination_alternative": {
+      "id": "committed-chilled-relay",
+      "available_at_s": 1570,
+      "scope": "L01 load custody only",
+      "eligible_with_no_exchange_if_actual_temperature_before_transfer_legal": true,
+      "recipient": "relay-cold-room",
+      "original_recipient_delivery": "next scheduled shipment, no direct delivery receipt at 2780",
+      "relay_max_c": 6,
+      "separate_confirmation_required": true
+    }
   },
   "cooling_box_intervals": [
     {
@@ -2486,8 +2516,9 @@
       "id": "L01-traffic-wait",
       "starts_s": 492,
       "ends_s": 505,
-      "ambient_c": 35,
-      "ramp_outside_heat_w_k": 2.4
+      "ambient_c": null,
+      "ramp_outside_heat_w_k": 2.4,
+      "ambient_reference": "station.external_temp_c"
     }
   ],
   "custody_readbacks": [
@@ -2496,21 +2527,21 @@
       "at_s": 435,
       "state": "available-charger-handoff",
       "chiller_zone": "S0",
-      "min_bay_ready_s": 487
+      "min_bay_ready_s": 476
     },
     {
       "id": "K24",
       "at_s": 438,
-      "state": "qualified-for-L02-if-retained",
+      "state": "staged-spare-ready-too-late-for-L02",
       "chiller_zone": "S0",
-      "min_bay_ready_s": 501
+      "min_bay_ready_s": 490
     },
     {
       "id": "K25",
       "at_s": 438,
       "state": "temperature-label-lost",
       "chiller_zone": "S1",
-      "measurable_again_s": 546
+      "first_possible_new_label_s": 481
     }
   ],
   "handoff_transport": {
@@ -2541,7 +2572,7 @@
       "name": "damage-report-K25",
       "physical_s": 467,
       "actual_independent_notice_s": 468,
-      "state": "not identifiable until 546"
+      "state": "do not count for picking until authenticated new attached recorder"
     },
     {
       "name": "propose-shift-sole-qualified-replacement",
@@ -2583,5 +2614,25 @@
     ],
     "new_physical_handoff_should_affect_L02_latest_pick_s": 482,
     "advance_reservation_if_uncertain_keeps_L02_can_use_noncontested_kit_if_genuinely_independent": true
+  },
+  "physical_carrier_terminal": {
+    "program": "carrier_scan",
+    "records_actual_station_and_road_fit_without_temperature_certification": true,
+    "initial_epoch": 0,
+    "commands": [
+      "remove-from-rack",
+      "fit-road-box",
+      "issue-next-box"
+    ],
+    "actual_times_s": {
+      "remove-from-rack": 476,
+      "fit-road-box": 505,
+      "issue-next-box": 482
+    },
+    "answers": [
+      "moved",
+      "moved-no-reply",
+      "stayed"
+    ]
   }
 }

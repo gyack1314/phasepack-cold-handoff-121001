@@ -1,0 +1,5 @@
+case,physical_s,received_s,serial,clock,signed_recorder,scope
+intact-log,469,481,K25,bay-clock-v8,plate-history-first.csv,label-restored
+known-warm-log,469,481,K25,bay-clock-v8,plate-history-second.csv,label-restored
+foreign-log,469,481,K25,bay-clock-v7,plate-history-first.csv,previous-load
+late-log,469,482.05,K25,bay-clock-v8,plate-history-first.csv,label-restored
