@@ -2421,7 +2421,16 @@
       "t_s": 490,
       "type": "read_box_probe",
       "job": "L01",
-      "air_temperature_c": 5.16
+      "air_temperature_c": 4.73
     }
-  ]
+  ],
+  "handoff_actual_case": {
+    "time_s": 490,
+    "job": "L01",
+    "packing_h_w_m2_k": 8,
+    "configured_panel_count": 2,
+    "transport_sensor_grade_c": 0.15,
+    "bay_window_ends_s": 535,
+    "loaded_plate_lot": "pool-K"
+  }
 }
