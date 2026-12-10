@@ -12,13 +12,15 @@
 
 ## 环境与资料检查
 
-Linux x86-64，GCC 12、CMake 3.20 或以上、Python 3.11。校准测线查看器读取指定工况，打印采样窗内一个位置的范围及最大幅度出现时刻。来件检查用于发现标定记录缺失、重复采样和无对应工况编号。
+Linux x86-64，GCC 12、CMake 3.20 或以上。校准测线查看器读取指定工况，打印采样窗内一个位置的范围及最大幅度出现时刻。CTest 检查两个公开标定文件的观察入口。
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
-python3 tools/check_materials.py data
+ctest --test-dir build --output-on-failure
 ./build/inspect_curve data/reference.csv chill-hard 0
 ```
 
 需要验证查看器的内存安全时，可用同一编译器构建带 AddressSanitizer 的可执行文件，再读取同一份测线。
+
+装车时的货温由各来件给定，途中确实获取的箱温样点可用于核对。冷板没有因箱温读数而改变持有方或确证内部相态。

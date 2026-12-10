@@ -2108,7 +2108,8 @@
         8,
         14
       ],
-      "priority": 1
+      "priority": 1,
+      "initial_box_temperature_c": 4.5
     },
     {
       "job": "L02",
@@ -2122,7 +2123,8 @@
         8,
         14
       ],
-      "priority": 2
+      "priority": 2,
+      "initial_box_temperature_c": 4.42
     },
     {
       "job": "L03",
@@ -2136,7 +2138,8 @@
         8,
         14
       ],
-      "priority": 3
+      "priority": 3,
+      "initial_box_temperature_c": 4.68
     },
     {
       "job": "L04",
@@ -2150,7 +2153,8 @@
         8,
         14
       ],
-      "priority": 4
+      "priority": 4,
+      "initial_box_temperature_c": 4.94
     },
     {
       "job": "L05",
@@ -2164,7 +2168,8 @@
         8,
         14
       ],
-      "priority": 1
+      "priority": 1,
+      "initial_box_temperature_c": 3.9
     },
     {
       "job": "L06",
@@ -2178,7 +2183,8 @@
         8,
         14
       ],
-      "priority": 2
+      "priority": 2,
+      "initial_box_temperature_c": 4.16
     },
     {
       "job": "L07",
@@ -2192,7 +2198,8 @@
         8,
         14
       ],
-      "priority": 3
+      "priority": 3,
+      "initial_box_temperature_c": 4.42
     },
     {
       "job": "L08",
@@ -2206,7 +2213,8 @@
         8,
         14
       ],
-      "priority": 4
+      "priority": 4,
+      "initial_box_temperature_c": 4.68
     },
     {
       "job": "L09",
@@ -2220,7 +2228,8 @@
         8,
         14
       ],
-      "priority": 1
+      "priority": 1,
+      "initial_box_temperature_c": 4.94
     },
     {
       "job": "L10",
@@ -2234,7 +2243,8 @@
         8,
         14
       ],
-      "priority": 2
+      "priority": 2,
+      "initial_box_temperature_c": 3.9
     },
     {
       "job": "L11",
@@ -2248,7 +2258,8 @@
         8,
         14
       ],
-      "priority": 3
+      "priority": 3,
+      "initial_box_temperature_c": 4.16
     },
     {
       "job": "L12",
@@ -2262,7 +2273,8 @@
         8,
         14
       ],
-      "priority": 4
+      "priority": 4,
+      "initial_box_temperature_c": 4.42
     },
     {
       "job": "L13",
@@ -2276,7 +2288,8 @@
         8,
         14
       ],
-      "priority": 1
+      "priority": 1,
+      "initial_box_temperature_c": 4.68
     },
     {
       "job": "L14",
@@ -2290,7 +2303,8 @@
         8,
         14
       ],
-      "priority": 2
+      "priority": 2,
+      "initial_box_temperature_c": 4.94
     },
     {
       "job": "L15",
@@ -2304,7 +2318,8 @@
         8,
         14
       ],
-      "priority": 3
+      "priority": 3,
+      "initial_box_temperature_c": 3.9
     },
     {
       "job": "L16",
@@ -2318,7 +2333,8 @@
         8,
         14
       ],
-      "priority": 4
+      "priority": 4,
+      "initial_box_temperature_c": 4.16
     },
     {
       "job": "L17",
@@ -2332,7 +2348,8 @@
         8,
         14
       ],
-      "priority": 1
+      "priority": 1,
+      "initial_box_temperature_c": 4.42
     },
     {
       "job": "L18",
@@ -2346,7 +2363,8 @@
         8,
         14
       ],
-      "priority": 2
+      "priority": 2,
+      "initial_box_temperature_c": 4.68
     }
   ],
   "handed_over": {
@@ -2398,6 +2416,12 @@
       "type": "receive_return",
       "job": "L01",
       "plate": "K00"
+    },
+    {
+      "t_s": 490,
+      "type": "read_box_probe",
+      "job": "L01",
+      "air_temperature_c": 5.16
     }
   ]
 }
