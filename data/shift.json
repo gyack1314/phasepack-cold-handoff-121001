@@ -347,12 +347,12 @@
         60
       ],
       "initial_t_c": [
-        -7,
-        -4,
-        -1.0,
-        1.76,
-        -2,
-        -5
+        -17,
+        -18,
+        -17,
+        -16,
+        -16,
+        -16
       ],
       "cabinet_zone": "S0",
       "custody": "charger"
@@ -515,12 +515,12 @@
         60
       ],
       "initial_t_c": [
-        -7,
-        -4,
-        -1.0,
-        2.14,
-        -2,
-        -5
+        -12,
+        -14,
+        -13,
+        -12,
+        -12,
+        -12
       ],
       "cabinet_zone": "S0",
       "custody": "charger"
@@ -2105,7 +2105,6 @@
       "arrive_s": 2160,
       "last_pick_s": 285,
       "allowed_pack_h": [
-        8,
         14
       ],
       "priority": 1,
@@ -2129,7 +2128,12 @@
         "K16",
         "K24"
       ],
-      "latest_alternate_pick_s": 478
+      "latest_alternate_pick_s": 478,
+      "known_requires_only_coldest_state_may_substitute": true,
+      "repair_only_candidates": [
+        "K16",
+        "K25"
+      ]
     },
     {
       "job": "L03",
@@ -2426,18 +2430,21 @@
       "t_s": 490,
       "type": "read_box_probe",
       "job": "L01",
-      "air_temperature_c": 4.73
+      "air_temperature_c": 4.69
     }
   ],
   "handoff_actual_case": {
     "time_s": 490,
     "job": "L01",
-    "packing_h_w_m2_k": 8,
+    "packing_h_w_m2_k": 14,
     "configured_panel_count": 2,
     "transport_sensor_grade_c": 0.15,
     "bay_window_ends_s": 535,
     "loaded_plate_lot": "pool-K",
-    "roadside_at_s": 505
+    "roadside_at_s": 505,
+    "operator_published_s": 422,
+    "old_K00_custody": "sealed-on-L01-until-actual-roadside-swap",
+    "frozen_temperature_threshold_in_c": 6
   },
   "cooling_box_intervals": [
     {
@@ -2487,5 +2494,45 @@
       14
     ],
     "independent_operator_ack_required": true
-  }
+  },
+  "branch_events": [
+    {
+      "name": "request-route-L01-urgent",
+      "physical_s": 422,
+      "basis": "reported arrival 2780"
+    },
+    {
+      "name": "L02-reserves-frozen-spare",
+      "physical_s": 465,
+      "requires_candidate_pool": [
+        "K16",
+        "K25"
+      ]
+    },
+    {
+      "name": "damage-report-K25",
+      "physical_s": 467,
+      "actual_independent_notice_s": 468,
+      "state": "not identifiable until 546"
+    },
+    {
+      "name": "propose-shift-sole-qualified-replacement",
+      "physical_s": 474,
+      "crew_ack_before_s": 482
+    },
+    {
+      "name": "observed-actual-roadside-transfer",
+      "physical_s": 505,
+      "action_versions": [
+        "accepted-K16",
+        "not-exchanged"
+      ]
+    },
+    {
+      "name": "operator-return-check",
+      "physical_s": 2980,
+      "original_asset": "K00",
+      "may-be-sent-back-to-quarantine-first": true
+    }
+  ]
 }
