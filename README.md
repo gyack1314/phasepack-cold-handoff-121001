@@ -38,3 +38,47 @@ ctest --test-dir build --output-on-failure
 离站可以实际错装来自独立库位的 K24。它的真实路线从 490 秒出库开始，原从架上取的 K16 仍在运输盒，不能倒签发给 L02。K00 真实拆下后才进入回收。回收测试分别实测两个处理柜的温度条件；仓管收回后，冷链按与这块板同号的热状态重新评估 L16。两面近表层探头的位置是离各材料外表面 0.078125 mm。
 
 包体外温引用 external_temp_c 时，记录折点之间线性插值，末点后维持末值。来件中按具体时间区间记录的开箱或保温套工况优先。
+
+## 蓄冷板交接工具 coldhandoff
+
+`src/` 下的 `coldhandoff` 把充冷柜温度与板的前序履历推算成可交货的保冷时长，并用于出车拣货与实际归还。全部热计算用同一套焓法相变求解器（`src/plate.hpp`）：厚度方向一维有限体积、格心网格、θ 时间格式，以焓为未知量做阻尼牛顿迭代（三对角），理想（锐界面）与过渡温区（糊状区）相变共用同一 T(H) 分段线性求逆，严格守恒。
+
+### 子命令
+
+```sh
+# 独立台架校验：相变面位置、焓账、单相空间收敛阶
+./build/coldhandoff verify --data data
+# 交班案例全流程：延期→换板评估→错装核对→归还复验→拣货与短缺
+./build/coldhandoff run --data data --work work --carrier-scan ./build/carrier_scan --out out
+# 按板号与采样时刻回查温度剖面与相变区位置（含两种典型状态辨别）
+./build/coldhandoff query --data data --archive out/archive.json --plate K25 --at 500
+# 按凭号查适用窗口、计划变更、生效配板与短缺范围
+./build/coldhandoff voucher --report out/report.json --job L02
+```
+
+- `verify` 对照独立标定：chill-hard/chill-soft 的相变面位置对 Neumann 精确解（误差限 0.8 mm），焓账差对可用蓄冷量（限 1%），双面不等温固态参考的空间加密收敛阶（须至少二阶）。
+- `run` 输出 `out/report.json`（延期分析、错装核对、K25 复签案、K00 归还复验、各载荷配板票据与短缺范围、板台账）与 `out/archive.json`（每块板的热履历段，供回查重放）。实物交接经 `carrier_scan` 实物台账执行并读回真实状态（代次、回条中断/实物未移的 75 处理、子进程超时重试）。
+- 同一实物同一面温读数可能对应两条履历（K25 的冻实芯/液核芯）；缺前序记录或履历矛盾时只按较坏履历出具有依据保证，其余只报告可确认范围。
+
+### 性能与内存安全
+
+96 块板 × 384 单元 × 18 份载荷，从延期请求到拣货调整与原车风险可查：两核 Linux 约 10 s（限 24 s），峰值 RSS 约 27 MiB（限 160 MiB）。同一套资料上的替换与实际归还在 AddressSanitizer 下完成：
+
+```sh
+cmake -S . -B build-asan -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCOLDHANDOFF_ASAN=ON
+cmake --build build-asan
+ASAN_OPTIONS=detect_leaks=1 ./build-asan/coldhandoff run --data data --work work-asan \
+    --carrier-scan ./build-asan/carrier_scan --out out-asan
+```
+
+ASan 构建对全部目标加 `-no-pie`：GCC 12 的 ASan 与 PIE+ASLR 组合在启动时会间歇性发生影子内存映射冲突（工具链层抖动，非代码缺陷），`-no-pie` 可消除。
+
+### 测试
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+CTest 覆盖：两条标定测线查看、独立台架校验（`verify_bench`）、交班全流程（`shift_run`，限时 24 s）、K25 两履历回查辨别（`query_k25`）。
